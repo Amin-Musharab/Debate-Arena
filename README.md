@@ -1,6 +1,6 @@
 # AI Debate Arena
 
-Real-time LangGraph debate between two agents with moderator interrupts, tool visibility, and a live momentum scoreboard.
+Real-time LangGraph based debate between two agents with moderator interrupts, tool visibility, and a live momentum scoreboard.
 
 ## Setup
 - Python 3.12 recommended; create a venv.
